@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>FrameDrop — YouTube &amp; Instagram downloader</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>FrameDrop</h1>
+    <p>Paste a YouTube video or public Instagram post link to download it in the best available quality.</p>
+    <form id="download-form">
+      <label for="url">Video or post link</label>
+      <div class="link-row">
+        <input id="url" type="url" placeholder="https://…" autocomplete="url" required>
+        <button type="button" id="paste">Paste</button>
+      </div>
+      <button type="submit" id="submit">Download</button>
+    </form>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <footer>
+      <p>Instagram carousels download as a ZIP.</p>
+      <p>Only save media you own or have permission to download.</p>
+    </footer>
+  </main>
+</body>
+</html>

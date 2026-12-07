@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  font: 100%/1.5 system-ui, sans-serif;
+  background: white;
+  color: black;
+}
+
+body { margin: 0; }
+main {
+  max-width: 36rem;
+  margin: clamp(2rem, 10vh, 6rem) auto;
+  padding: 0 1.25rem;
+}
+
+h1 { margin: 0 0 .5rem; font-size: 2rem; line-height: 1.2; }
+p { margin: 0; }
+form { margin-top: 2rem; }
+label { display: block; margin-bottom: .4rem; font-weight: 600; }
+.link-row { display: flex; gap: .5rem; }
+
+input, button {
+  min-height: 2.75rem;
+  border: 1px solid black;
+  border-radius: .2rem;
+  background: white;
+  color: black;
+  font: inherit;
+}
+
+input { flex: 1; min-width: 0; padding: .5rem .75rem; }
+input::placeholder { color: black; opacity: 1; }
+button { padding: .5rem 1rem; cursor: pointer; }
+#submit { margin-top: .75rem; background: black; color: white; }
+button:hover:not(:disabled) { text-decoration: underline; }
+button:disabled { background: white; color: black; border-style: dashed; cursor: wait; }
+:focus-visible { outline: 2px solid black; outline-offset: 2px; }
+::selection { background: black; color: white; }
+
+.status:not(:empty) { margin-top: 1rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.status.error { border-left: 3px solid black; padding-left: .75rem; }
+a { color: inherit; text-decoration: underline; }
+footer { margin-top: 2rem; font-size: .875rem; }
